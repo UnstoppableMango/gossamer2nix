@@ -31,6 +31,6 @@ nix flake update       # update flake inputs (Makefile: make update)
 
 ## Gotchas
 
-- Binary cache: `mangopkgs.cachix.org` configured in `flake.nix` `nixConfig` — needed to avoid rebuilding the `gossamer` toolchain itself from the overlay.
+- Binary cache: `unstoppablemango.cachix.org`, where unmango/pkgs pushes, configured in `flake.nix` `nixConfig` — needed to avoid rebuilding the `gossamer` toolchain itself from the overlay.
 - No deps-lock generation yet, so `buildGossamerApplication` currently has no offline/sandboxed dependency fetching — that's the main planned feature (see GOALS.md), not yet real.
 - x86_64-darwin dropped from supported systems (see commit history) — don't assume it works.
